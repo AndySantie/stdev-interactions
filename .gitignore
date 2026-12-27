@@ -1,0 +1,11 @@
+# Arquivos locais e artefatos de empacotamento
+*.zip
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.vscode/
+.idea/
